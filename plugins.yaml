@@ -473,9 +473,9 @@ plugins:
     dir: null
     disabled: false
     resolved:
-      version: 084f88b
+      version: 14b472d
       ref_type: sha
-      commit_sha: 084f88b112752131d3ad1e3773c492e1511ca92b
+      commit_sha: 14b472db239739ac3b9b561399e63efee073f3ae
     registry:
       name: vimbadmin-crs-plugin
       type: 3rd-party
